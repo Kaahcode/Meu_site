@@ -288,42 +288,36 @@ footer a:hover {
 
 /* Ajustes para celular */
 
+/* Níveis de linguagens - celular */
 @media (max-width: 576px) {
 
-  .carousel {
+  .porcentagem h2.text-center {
+    font-size: 1.5rem;
+    margin-bottom: 2rem !important;
+  }
+
+  .porcentagem .col-lg-4 {
+    width: 100%;
     margin-bottom: 2rem;
+    text-align: center;
   }
 
-  .carousel-item {
-    height: 17rem;
-    min-height: 17rem;
+  .nivel {
+    width: 105px;
+    height: 105px;
+    font-size: 1.5rem;
+    border-width: 5px;
+    margin-bottom: .8rem;
   }
 
-  .carousel-item .container {
-    padding: 1rem 2.5rem;
-    justify-content: center;
+  .porcentagem .col-lg-4 h2 {
+    font-size: 1.2rem;
+    margin-bottom: .8rem;
   }
 
-  .carousel-item h1 {
-    font-size: 1.45rem;
-    line-height: 1.3;
-    margin-bottom: .7rem;
-  }
-
-  .carousel-item p {
-    font-size: .9rem;
-    line-height: 1.4;
-    margin-bottom: .7rem;
-  }
-
-  .carousel-item .btn {
-    font-size: .85rem;
-    padding: .45rem 1.1rem;
-  }
-
-  .carousel-indicators [data-bs-target] {
-    width: 25px;
-    height: 3px;
+  .skill {
+    height: 9px;
+    margin: 0 2rem;
   }
 
 }

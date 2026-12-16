@@ -337,7 +337,6 @@ footer a:hover {
 
 }
 
-
 /* Níveis de linguagens - celular */
 @media (max-width: 576px) {
 
@@ -347,12 +346,8 @@ footer a:hover {
   }
 
   .porcentagem h2.text-center {
-    font-size: 1.35rem;
-    margin-bottom: 1.8rem !important;
-  }
-
-  .porcentagem .row {
-    margin: 0;
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem !important;
   }
 
   .porcentagem .col-lg-4 {
@@ -363,21 +358,22 @@ footer a:hover {
   }
 
   .nivel {
-    width: 95px;
-    height: 95px;
-    border-width: 5px;
-    font-size: 1.4rem;
-    margin: 0 auto .7rem;
+    width: 85px;
+    height: 85px;
+    border-width: 4px;
+    font-size: 1.25rem;
+    margin: 0 auto .5rem;
   }
 
   .porcentagem .col-lg-4 h2 {
-    font-size: 1.1rem;
-    margin-bottom: .7rem;
+    font-size: 1rem;
+    margin-bottom: .6rem;
   }
 
   .skill {
-    width: 75%;
-    height: 8px;
+    width: 80%;
+    height: 7px;
     margin: 0 auto;
   }
+
 }

@@ -1,700 +1,303 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!doctype html>
+<html lang="pt-BR" data-bs-theme="dark">
 
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Karen Gonzaga</title>
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <!-- W3.CSS -->
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
-
-  <!-- Fontes -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-
-  <!-- Ícones -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-  <style>
-    body,
-    h1,
-    h2,
-    h3,
-    h4,
-    h5,
-    h6 {
-      font-family: "Montserrat", sans-serif;
-    }
-
-    /* Menu lateral */
-    .w3-sidebar {
-      width: 120px;
-      background: #222;
-    }
-
-    /* Conteúdo principal */
-    #main {
-      margin-left: 120px;
-    }
-
-    /* Foto de perfil */
-    .foto-perfil {
-      width: 100%;
-      max-width: 140px;
-      height: 140px;
-      border-radius: 50%;
-      object-fit: cover;
-    }
-
-    /* Imagem da seção sobre */
-    .foto-sobre {
-      width: 600px;
-      max-width: 100%;
-      height: 450px;
-      object-fit: cover;
-      border: 1px solid rgb(72, 64, 64);
-      box-shadow: 3px 3px 8px rgb(43, 40, 40);
-    }
-
-    /* Imagens dos projetos */
-    .foto-projeto {
-      width: 100%;
-      height: 250px;
-      object-fit: cover;
-      border: 2px solid rgb(131, 127, 127);
-      box-shadow: 2px 3px 3px rgb(43, 40, 40);
-      cursor: pointer;
-    }
-
-    /* Responsividade */
-    @media only screen and (max-width: 600px) {
-
-      #main {
-        margin-left: 0;
-      }
-
-      .foto-sobre {
-        height: auto;
-      }
-    }
-  </style>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
 </head>
 
-
-<body class="w3-black">
-
-  <!-- MENU LATERAL -->
-
-  <nav class="w3-sidebar w3-bar-block w3-small w3-hide-small w3-center">
-
-    <!-- Foto -->
-    <img src="arquivos/Perfil/eu.webp" alt="Foto de Karen" class="foto-perfil">
-
-    <!-- HOME -->
-    <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-black">
-
-      <i class="fa fa-home w3-xxlarge"></i>
-
-      <p>HOME</p>
-
-    </a>
-
-    <!-- SOBRE -->
-    <a href="#about" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
-
-      <i class="fa fa-user w3-xxlarge"></i>
-
-      <p>SOBRE MIM</p>
-
-    </a>
-
-
-    <!-- PROJETOS -->
-    <a href="#projetos" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
-
-      <i class="fa fa-eye w3-xxlarge"></i>
-
-      <p>PROJETOS</p>
-
-    </a>
-
-    <!-- CONTATO -->
-    <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
-
-      <i class="fa fa-envelope w3-xxlarge"></i>
-
-      <p>CONTATO</p>
-
-    </a>
-
-  </nav>
-
-  <!-- MENU PARA CELULAR -->
-
-  <div class="w3-top w3-hide-large w3-hide-medium">
-
-    <div class="w3-bar w3-black w3-opacity w3-hover-opacity-off w3-center w3-small">
-
-      <a href="#home" class="w3-bar-item w3-button" style="width:25%">
-        HOME
-      </a>
-
-      <a href="#about" class="w3-bar-item w3-button" style="width:25%">
-        SOBRE
-      </a>
-
-      <a href="#projetos" class="w3-bar-item w3-button" style="width:25%">
-        PROJETOS
-      </a>
-
-      <a href="#contact" class="w3-bar-item w3-button" style="width:25%">
-        CONTATO
-      </a>
-
-    </div>
-
-  </div>
-
-
-  <!-- CONTEÚDO PRINCIPAL -->
-
-
-  <div class="w3-padding-large" id="main">
-
-    <!-- HOME -->
-
-    <header class="w3-container w3-padding-64 w3-center w3-black" id="home">
-
-      <h1 class="w3-jumbo">
-
-        <span class="w3-hide-small">
-          Olá, eu sou
-        </span>
-
-        Karen Gonzaga.
-
-      </h1>
-
-
-      <h5>
-        Engenheira de Software em formação.
-      </h5>
-
-
-      <img src="arquivos/Fotos/IMAGEM 3.png" alt="Karen Gonzaga" class="w3-image foto-sobre">
-
-    </header>
-
-    <!-- SOBRE MIM -->
-
-    <div class="w3-content w3-justify w3-text-grey w3-padding-64" id="about">
-
-
-      <h2 class="w3-text-light-grey">
-        Sobre Mim
-      </h2>
-
-
-      <hr style="width:200px" class="w3-opacity">
-
-
-
-      <div class="w3-center">
-
-        <h6 class="w3-text-light-grey">
-
-          <b>
-           Trilhado no caminho da tecnologia 
-
-          </b>
-
-        </h6>
-
-      </div>
-
-
-
-      <p>
-
-        Por que Engenharia de Software?
-
-        <br>
-        <br>
-
-        A engenharia projeta o futuro, a tecnologia o executa e, juntas,
-        elas movem o mundo com soluções inovadoras.
-
-        <br>
-        <br>
-
-        Escolhi fazer parte desse universo motivada pelo desejo de impulsionar mudanças e transformar sonhos e objetivos em realidade.
-
-      </p>
-
-
-
-      <p>
-
-        <b>Email:</b>
-
-        karen.engsoftware@gmail.com
-
-      </p>
-
-      <!-- GITHUB -->
-
-      <p>
-
-        <a href="https://github.com/Kaahcode" title="GitHub" target="_blank" rel="noopener noreferrer"
-          class="w3-text-light-grey">
-
-          <i class="fa fa-github w3-xlarge"></i>
-
-          GITHUB
-
-        </a>
-
-      </p>
-
-      <!-- HABILIDADES -->
-
-      <h3 class="w3-padding-16 w3-text-light-grey">
-
-        Níveis de linguagens:
-      </h3>
-
-
-      <!-- JAVA -->
-
-      <p class="w3-wide">
-        Java
-      </p>
-
-      <div class="w3-white">
-
-        <div class="w3-dark-grey w3-center" style="height:28px;width:75%">
-
-          75%
-
-        </div>
-
-      </div>
-
-
-
-      <!-- PYTHON -->
-
-      <p class="w3-wide">
-        Python
-      </p>
-
-      <div class="w3-white">
-
-        <div class="w3-dark-grey w3-center" style="height:28px;width:85%">
-
-          85%
-
-        </div>
-
-      </div>
-
-
-      <!-- JAVASCRIPT -->
-
-      <p class="w3-wide">
-        JavaScript
-      </p>
-
-      <div class="w3-white">
-
-        <div class="w3-dark-grey w3-center" style="height:28px;width:60%">
-
-          60%
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-    <!-- PROJETOS -->
-
-    <div class="w3-padding-64 w3-content" id="projetos">
-
-
-      <h2 class="w3-text-light-grey">
-
-        Meus Projetos
-
-      </h2>
-
-
-      <hr style="width:200px" class="w3-opacity">
-
-
-      <div class="w3-row-padding" style="margin:0">
-
-
-        <div class="w3-col l9 m9 w3-margin-bottom" style="margin:auto;float:none">
-
-
-          <ul class="w3-ul w3-white w3-center w3-opacity w3-hover-opacity-off">
-
-
-            <!-- TÍTULO -->
-
-            <li class="w3-dark-grey w3-xlarge w3-padding-32">
-
-            Clique nos links abaixo:
-
-            </li>
-
-
-            <!-- PROJETO 1 -->
-
-            <li class="w3-padding-16">
-
-              <a href="WEATHER/clima.html" class="w3-hover-text-grey" style="text-decoration:none;color:inherit">
-
-                1 - Aplicativo de Clima
-
-              </a>
-
-            </li>
-
-
-
-            <!-- PROJETO 2 -->
-
-            <li class="w3-padding-16">
-
-              <a href="FIN/financas.html" class="w3-hover-text-grey" style="text-decoration:none;color:inherit">
-
-                2 - Controle Financeiro
-
-              </a>
-
-            </li>
-
-
-
-            <!-- PROJETO 3 -->
-
-            <li class="w3-padding-16">
-
-              <a href="C_USER/cadastro.html" class="w3-hover-text-grey" style="text-decoration:none;color:inherit">
-
-                3 - Cadastro de usuários
-
-              </a>
-
-            </li>
-
-
-
-            <!-- PROJETO 4 -->
-
-            <li class="w3-padding-16">
-
-              <a href="LOG/login.html" class="w3-hover-text-grey" style="text-decoration:none;color:inherit">
-
-                4 - Caixa de login
-
-              </a>
-
-            </li>
-
-
-
-            <!-- PROJETO 5 -->
-
-            <li class="w3-padding-16">
-
-              <a href="C_M/conversor.html" class="w3-hover-text-grey" style="text-decoration:none;color:inherit">
-
-                5 - Conversor de Moedas
-
-              </a>
-
-            </li>
-
-
+<body>
+
+  <!-- MENU -->
+  <header data-bs-theme="dark">
+    <nav class="navbar navbar-expand-md fixed-top bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#myCarousel">Karen Gonzaga</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+          aria-controls="navbarCollapse" aria-expanded="false" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav me-auto mb-2 mb-md-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#myCarousel">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">Sobre mim</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contato</a></li>
           </ul>
-
+          <a class="btn btn-outline-light" href="https://github.com/Kaahcode" target="_blank"
+            rel="noopener noreferrer"><i class="bi bi-github"></i> GitHub</a>
         </div>
+      </div>
+    </nav>
+  </header>
 
+  <main>
+    <!-- ANIMAÇÃO (fica acima do carrossel) -->
+    <div class="faixa-animacao">
+      <img src="arquivos/Fotos/animacao.gif" alt="Animação de tecnologia com a mensagem Bem-vindo ao meu portfólio">
+    </div>
+
+    <br>
+
+    <!-- CARROSSEL -->
+    <div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <div class="carousel-inner">
+
+        <div class="carousel-item active fundo-escuro">
+
+          <div class="container">
+
+            <h1> Me chamo Karen Gonzaga.</h1>
+            <p class="opacity-75"> Engenheira de Software em formação.</p>
+            <br>
+            <p><a class="btn btn-lg btn-primary" href="#projetos">Ver projetos</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item fundo-escuro">
+        <div class="container">
+          <div class="carousel-caption">
+            <h1>Por que Engenharia de Software?</h1>
+            <p>A engenharia projeta o futuro, a tecnologia o executa e, juntas, transformam o mundo com inovação.</p>
+            <br>
+            <p><a class="btn btn-lg btn-primary" href="#about">Sobre mim</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item fundo-escuro">
+        <div class="container">
+          <div class="carousel-caption text-end">
+            <h1>Vamos conversar?</h1>
+            <p>Envie uma mensagem e entro em contato.</p>
+            <p><a class="btn btn-lg btn-primary" href="#contact">Contato</a></p>
+          </div>
+        </div>
       </div>
 
     </div>
 
-    <!-- CONTATO -->
-
-    <div class="w3-padding-64 w3-content w3-text-grey" id="contact">
-
-
-      <h2 class="w3-text-light-grey">
-
-        Contato
-
-      </h2>
-
-
-      <hr style="width:200px" class="w3-opacity">
+    <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Próximo</span>
+    </button>
+    </div>
 
 
+    <div class="container porcentagem">
 
-      <div class="w3-section">
-
-        <p>
-
-          <i class="fa fa-envelope fa-fw w3-text-white w3-xxlarge w3-margin-right"></i>
-
-          Email:
-          karen.engsoftware@gmail.com
-
-        </p>
-
+      <!-- NÍVEIS DE LINGUAGENS -->
+      <h2 class="text-center mb-4">Níveis de linguagens</h2>
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="nivel">75%</div>
+          <h2 class="fw-normal">Java</h2>
+          <div class="progress skill" role="progressbar" aria-label="Java" aria-valuenow="75" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar" data-valor="75"></div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="nivel">85%</div>
+          <h2 class="fw-normal">Python</h2>
+          <div class="progress skill" role="progressbar" aria-label="Python" aria-valuenow="85" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar" data-valor="85"></div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="nivel">60%</div>
+          <h2 class="fw-normal">JavaScript</h2>
+          <div class="progress skill" role="progressbar" aria-label="JavaScript" aria-valuenow="60" aria-valuemin="0"
+            aria-valuemax="100">
+            <div class="progress-bar" data-valor="60"></div>
+          </div>
+        </div>
       </div>
 
+      <!-- SOBRE MIM -->
+      <hr class="featurette-divider">
+      <div class="row featurette" id="about">
+        <div class="col-md-7">
+          <h2 class="featurette-heading fw-normal lh-1">
+            Uma Engenheira de Software em formação!
+          </h2>
+          <p class="lead mt-4">
+            Escolhi fazer parte desse universo motivada pelo desejo de impulsionar mudanças e transformar sonhos e
+            objetivos em realidade.
+          </p>
+          <p><b>Email:</b> karen.engsoftware@gmail.com</p>
+        </div>
+        <div class="col-md-5 text-center">
+          <img src="arquivos/Perfil/eu.webp" alt="Foto de Karen" class="foto-perfil" data-ampliar>
+        </div>
+      </div>
 
-      <p>
+      <!-- PROJETOS -->
+      <hr class="featurette-divider">
+      <div class="row featurette" id="projetos">
+        <div class="col-md-5">
+          <ul class="list-group lista-projetos rounded-0">
+            <li class="list-group-item text-white fs-5" style="background-color: #d45af6; border-color: #dc99ee;"> Veja
+              aqui:</li>
+            <li class="list-group-item"><a href="WEATHER/clima.html">1 - Aplicativo de Clima</a></li>
+            <li class="list-group-item"><a href="FIN/financas.html">2 - Controle Financeiro</a></li>
+            <li class="list-group-item"><a href="C_USER/cadastro.html">3 - Cadastro de usuários</a></li>
+            <li class="list-group-item"><a href="LOG/login.html">4 - Caixa de login</a></li>
+            <li class="list-group-item"><a href="C_M/conversor.html">5 - Conversor de Moedas</a></li>
+            <li class="list-group-item"><a href="Detector/detector_img.html"> 6 - Detector de imagem </a></li>
+          </ul>
+        </div>
+        <div class="col-md-7">
+          <h2 class="featurette-heading fw-normal lh-1">
+            Meus Projetos:
+            <span class="text-body-secondary">Clique em cima para testar.</span>
+          </h2>
+        </div>
+      </div>
 
-        Entrar em contato. 
-        <br>
-        Envie uma mensagem:
+      <!-- CONTATO -->
+      <hr class="featurette-divider">
+      <div class="row featurette" id="contact">
+        <div class="col-md-5">
+          <h3 class="featurette-heading fw-normal lh-1">
+            Contato:
+            <span class="text-body-secondary">Envie uma mensagem.</span>
+          </h3>
+          <p class="lead mt-4">
+            <i class="bi bi-envelope-fill me-2"></i>karen.engsoftware@gmail.com
+          </p>
+        </div>
+        <div class="col-md-7">
+          <form action="https://formsubmit.co/kaahmiih17@gmail.com" method="POST">
+            <input type="hidden" name="_next" value="http://127.0.0.1:5500/Meu_site_carousel.html">
+            <input type="hidden" name="_language" value="pt">
+            <input type="hidden" name="_subject" value="Nova mensagem do meu portfólio">
+            <input type="text" name="_honey" style="display:none">
 
-      </p>
+            <div class="mb-3">
+              <input class="form-control form-control-lg" type="text" placeholder="Nome" required name="nome">
+            </div>
+            <div class="mb-3">
+              <input class="form-control form-control-lg" type="email" placeholder="E-mail" required name="email">
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control form-control-lg" placeholder="Mensagem" required name="mensagem"
+                rows="6"></textarea>
+            </div>
+            <button class="btn btn-roxo btn-lg" type="submit">
+              <i class="bi bi-send-fill me-1"></i> Enviar mensagem
+            </button>
+          </form>
+        </div>
+      </div>
 
-
-      <!-- FORMULÁRIO -->
-
-      <form action="https://formsubmit.co/kaahmiih17@gmail.com" method="POST">
-
-        <!-- Página de retorno -->
-
-        <input type="hidden" name="_next" value="http://127.0.0.1:5500/Meu_site.html">
-
-
-
-        <!-- Idioma -->
-
-        <input type="hidden" name="_language" value="pt">
-
-        <!-- Assunto -->
-
-        <input type="hidden" name="_subject" value="Nova mensagem do meu portfólio">
-
-        <!-- Proteção contra spam -->
-
-        <input type="text" name="_honey" style="display:none">
-
-
-        <!-- NOME -->
-
-        <p>
-
-          <input class="w3-input w3-padding-16" type="text" placeholder="Nome" required name="nome">
-
-        </p>
-
-
-        <!-- EMAIL -->
-
-        <p>
-
-          <input class="w3-input w3-padding-16" type="email" placeholder="E-mail" required name="email">
-
-        </p>
-
-
-
-        <!-- MENSAGEM -->
-
-        <p>
-
-          <textarea class="w3-input w3-padding-16" placeholder="Mensagem" required name="mensagem" rows="6"></textarea>
-
-        </p>
-
-
-
-        <!-- BOTÃO -->
-
-        <p>
-
-          <button class="w3-button w3-light-grey w3-padding-large" type="submit">
-
-            <i class="fa fa-paper-plane"></i>
-
-            ENVIAR MENSAGEM
-
-          </button>
-
-        </p>
-
-
-      </form>
-
-
+      <hr class="featurette-divider">
     </div>
 
     <!-- RODAPÉ -->
+    <footer class="container">
+      <p class="float-end"><a href="#myCarousel">Voltar ao topo</a></p>
 
-    <footer class="w3-content w3-padding-64 w3-text-grey w3-xlarge">
-
-
-      <h3>
-        Minhas redes:
-      </h3>
-
-      <!-- INSTAGRAM -->
-
-      <p>
-
-        <a href="https://www.instagram.com/kah.dev_?stkn=MWZvajNlOWprY3g3bQ==" target="_blank" rel="noopener noreferrer"
-          class="w3-hover-opacity">
-
-          <i class="fa fa-instagram"></i>
-
-          Instagram
-
-        </a>
-
+      <h3>Minhas redes:</h3>
+      <p class="fs-5">
+        <a href="https://www.instagram.com/kaah.dev_" target="_blank" rel="noopener noreferrer"><i
+            class="bi bi-instagram"></i> Instagram</a><br>
+        <a href="https://www.tiktok.com/@kaahgonzaga.dev" target="_blank" rel="noopener noreferrer"><i
+            class="bi bi-tiktok"></i> TikTok</a>
       </p>
 
 
-      <!-- TIKTOK -->
-
-      <p>
-
-        <a href="https://www.tiktok.com/@kaahgonzaga.dev" target="_blank" rel="noopener noreferrer"
-          class="w3-hover-opacity">
-
-          <i class="fa fa-music"></i>
-
-          TikTok
-
-        </a>
-
+      <h3>Popular tags</h3>
+      <p class="d-flex flex-wrap gap-1">
+        <span class="badge rounded-0 bg-black border border-secondary">Inovação</span>
+        <span class="badge rounded-0 bg-secondary-subtle text-body">Dev</span>
+        <span class="badge rounded-0 bg-secondary-subtle text-body">Tecnologia</span>
+        <span class="badge rounded-0 bg-secondary-subtle text-body">Engenharia</span>
+        <span class="badge rounded-0 bg-secondary-subtle text-body">Ideas</span>
+        <span class="badge rounded-0 bg-secondary-subtle text-body">Tech</span>
+        <span class="badge rounded-0 bg-secondary-subtle text-body">TI</span>
+        <span class="badge rounded-0 bg-secondary-subtle text-body">Computação</span>
+        <span class="badge rounded-0 bg-secondary-subtle text-body">Software</span>
+        <span class="badge rounded-0 bg-secondary-subtle text-body">Games</span>
       </p>
 
-
-      <!-- TAGS -->
-
-      <h3>
-        POPULAR TAGS
-      </h3>
-
-
-      <p>
-
-        <span class="w3-tag w3-black w3-margin-bottom">
-          Inovação
-        </span>
-
-        <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">
-          Dev
-        </span>
-
-        <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">
-          Tecnologia
-        </span>
-
-        <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">
-          Engenharia
-        </span>
-
-        <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">
-          Ideas
-        </span>
-
-        <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">
-          Tech
-        </span>
-
-        <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">
-          TI
-        </span>
-
-        <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">
-          Computação
-        </span>
-
-        <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">
-          Software
-        </span>
-
-        <span class="w3-tag w3-dark-grey w3-small w3-margin-bottom">
-          Games
-        </span>
-
-      </p>
-
-
-
-      <p class="w3-medium">
-
-        Muito obrigada, volte sempre!
-
-      </p>
-
-
+      <p>Muito obrigada, volte sempre!</p>
     </footer>
-
-
-
-  </div>
-
+  </main>
 
   <!-- MODAL DA FOTO -->
-
-  <div id="modal01" class="w3-modal w3-black" style="padding-top:0" onclick="this.style.display='none'">
-
-
-    <span class="w3-button w3-black w3-xlarge w3-display-topright">
-
-      ×
-
-    </span>
-
-    <div class="w3-modal-content w3-animate-zoom w3-center w3-transparent w3-padding-64">
-
-      <img id="img01" class="w3-image">
-
-      <p id="caption"></p>
-
+  <div class="modal fade" id="modalFoto" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-transparent border-0 text-center">
+        <button type="button" class="btn-close btn-close-white ms-auto mb-2" data-bs-dismiss="modal"
+          aria-label="Fechar"></button>
+        <img id="imgModal" class="img-fluid" alt="">
+        <p id="legendaModal" class="mt-2"></p>
+      </div>
     </div>
-
-
   </div>
 
-
-  <!-- JAVASCRIPT -->
-
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
+    // Modal da foto
+    const modalFoto = new bootstrap.Modal(document.getElementById('modalFoto'));
+    document.querySelectorAll('[data-ampliar]').forEach(img => {
+      img.addEventListener('click', () => {
+        document.getElementById('imgModal').src = img.src;
+        document.getElementById('legendaModal').textContent = img.alt;
+        modalFoto.show();
+      });
+    });
 
-    function onClick(element) {
-
-      document.getElementById("img01").src =
-        element.src;
-
-      document.getElementById("caption").innerHTML =
-        element.alt;
-
-      document.getElementById("modal01").style.display =
-        "block";
-
-    }
-
+    // Barras de habilidade: enchem ao aparecer na tela
+    document.querySelectorAll('.skill .progress-bar').forEach(barra => {
+      barra.style.width = '0%';
+      new IntersectionObserver((entradas, obs) => {
+        if (!entradas[0].isIntersecting) return;
+        requestAnimationFrame(() => { barra.style.width = barra.dataset.valor + '%'; });
+        obs.disconnect();
+      }, { threshold: 0.5 }).observe(barra.parentElement);
+    });
   </script>
 
+  <script>
+    const elementos = document.querySelectorAll('.featurette');
 
-</body>
+    const observador = new IntersectionObserver((entradas) => {
+      entradas.forEach((entrada) => {
+        if (entrada.isIntersecting) {
+          entrada.target.classList.add('mostrar');
+        } else {
+          entrada.target.classList.remove('mostrar');
+        }
+      });
+    }, {
+      threshold: 0.10
+    });
 
-</html>
-
+    elementos.forEach((elemento) => {
+      observador.observe(elemento);
+    });
+  </script>
 
 </body>
 

@@ -289,35 +289,60 @@ footer a:hover {
 /* Ajustes para celular */
 
 /* Níveis de linguagens - celular */
+
+/* CARROSSEL - AJUSTE PARA CELULAR */
 @media (max-width: 576px) {
 
-  .porcentagem h2.text-center {
-    font-size: 1.5rem;
-    margin-bottom: 2rem !important;
+  .carousel {
+    margin-bottom: 2rem;
   }
 
-  .porcentagem .col-lg-4 {
-    width: 100%;
-    margin-bottom: 2rem;
+  .carousel-item {
+    height: 17rem;
+  }
+
+  .carousel-item .container {
+    padding: 1rem 3rem;
+    justify-content: center;
+  }
+
+  /* Títulos */
+  .carousel-item h1 {
+    font-size: 1.25rem;
+    line-height: 1.3;
+    margin-bottom: .6rem;
+    font-weight: 700;
+  }
+
+  /* Parágrafos */
+  .carousel-item p {
+    font-size: .8rem;
+    line-height: 1.5;
+    margin-bottom: .7rem;
+  }
+
+  /* Corrigir posicionamento dos textos */
+  .carousel-item .carousel-caption {
+    position: static;
+    padding: 0;
     text-align: center;
   }
 
-  .nivel {
-    width: 105px;
-    height: 105px;
-    font-size: 1.5rem;
-    border-width: 5px;
-    margin-bottom: .8rem;
+  /* Botões */
+  .carousel-item .btn {
+    font-size: .8rem;
+    padding: .45rem 1rem;
   }
 
-  .porcentagem .col-lg-4 h2 {
-    font-size: 1.2rem;
-    margin-bottom: .8rem;
+  /* Setas */
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 9%;
   }
 
-  .skill {
-    height: 9px;
-    margin: 0 2rem;
+  /* Risquinhos */
+  .carousel-indicators [data-bs-target] {
+    width: 23px;
+    height: 3px;
   }
-
 }

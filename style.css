@@ -286,11 +286,17 @@ footer a:hover {
   transition: 0.3s ease;
 }
 
+@media (max-width: 576px) {
+  .titulo-engenharia {
+    font-size: 1.15rem;
+    line-height: 1.3;
+    max-width: 250px;
+    margin: 0 auto .8rem;
+  }
+}
+
 /* Ajustes para celular */
 
-/* Níveis de linguagens - celular */
-
-/* CARROSSEL - AJUSTE PARA CELULAR */
 @media (max-width: 576px) {
 
   .carousel {
@@ -299,50 +305,34 @@ footer a:hover {
 
   .carousel-item {
     height: 17rem;
+    min-height: 17rem;
   }
 
   .carousel-item .container {
-    padding: 1rem 3rem;
+    padding: 1rem 2.5rem;
     justify-content: center;
   }
 
-  /* Títulos */
   .carousel-item h1 {
-    font-size: 1.25rem;
+    font-size: 1.45rem;
     line-height: 1.3;
-    margin-bottom: .6rem;
-    font-weight: 700;
-  }
-
-  /* Parágrafos */
-  .carousel-item p {
-    font-size: .8rem;
-    line-height: 1.5;
     margin-bottom: .7rem;
   }
 
-  /* Corrigir posicionamento dos textos */
-  .carousel-item .carousel-caption {
-    position: static;
-    padding: 0;
-    text-align: center;
+  .carousel-item p {
+    font-size: .9rem;
+    line-height: 1.4;
+    margin-bottom: .7rem;
   }
 
-  /* Botões */
   .carousel-item .btn {
-    font-size: .8rem;
-    padding: .45rem 1rem;
+    font-size: .85rem;
+    padding: .45rem 1.1rem;
   }
 
-  /* Setas */
-  .carousel-control-prev,
-  .carousel-control-next {
-    width: 9%;
-  }
-
-  /* Risquinhos */
   .carousel-indicators [data-bs-target] {
-    width: 23px;
+    width: 25px;
     height: 3px;
   }
+
 }

@@ -1,0 +1,302 @@
+/* Corpo da pagina*/
+
+body {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  color: rgb(var(--bs-tertiary-color-rgb));
+}
+
+/* Home principal*/
+header nav a,
+.w3-bar a.w3-bar-item,
+.navbar .navbar-nav .nav-link {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+header nav a:hover,
+header nav a.active:hover,
+.w3-bar a.w3-bar-item:hover,
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active:hover {
+  background-color: #d45af6;
+  color: #ffffff;
+  transform: translateY(-4px);
+}
+
+.featurette {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.featurette.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Base do Carrossel */
+.carousel {
+  margin-bottom: 4rem;
+}
+
+/* Manter a posição da imagem */
+.carousel-caption {
+  bottom: 3rem;
+  z-index: 10;
+}
+
+/* Declarar o tamanho dos elementos da imagem */
+.carousel-item {
+  height: 32rem;
+}
+
+/* Centralizar as linhas e colunas do carrosel */
+
+.marketing .col-lg-4 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.marketing .col-lg-4 p {
+  margin-right: .75rem;
+  margin-left: .75rem;
+}
+
+/* Featurettes */
+
+.featurette-divider {
+  margin: 5rem 0;
+}
+
+/* Porcetagem: Python, Java... */
+
+/* CSS */
+
+@media (min-width: 40em) {
+
+  /* tamanho do conteiner do carossel */
+  .carousel-caption p {
+    margin-bottom: 1.25rem;
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+
+  .featurette-heading {
+    font-size: 50px;
+  }
+}
+
+@media (min-width: 62em) {
+  .featurette-heading {
+    margin-top: 7rem;
+  }
+}
+
+
+/* PORTFÓLIO */
+
+body {
+  --bs-body-font-family: "Montserrat", sans-serif;
+}
+
+/* Links do menu levam a seções abaixo da navbar fixa */
+[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+/* Imagem de fundo dos slides */
+.slide-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .35;
+}
+
+.carousel-item.fundo-escuro {
+  background: #222;
+}
+
+/* Círculo com a porcentagem de cada linguagem */
+.nivel {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  border: 6px solid #9D00FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Barras de habilidade */
+.skill {
+  height: 12px;
+  background: #fff;
+  border-radius: 0;
+  margin: 0 .75rem;
+}
+
+.skill .progress-bar {
+  background-color: #9D00FF;
+  transition: width .8s ease-in-out, background-color .4s ease;
+}
+
+/* Foto de perfil */
+.foto-perfil {
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 2px solid rgb(163, 0, 203);
+  box-shadow: 2px 3px 8px rgb(90, 142, 255);
+  cursor: pointer;
+}
+
+/* Lista de projetos */
+.lista-projetos .list-group-item a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+.lista-projetos .list-group-item a:hover {
+  color: #9D00FF;
+}
+
+footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+footer a:hover {
+  opacity: .6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill .progress-bar {
+    transition: none;
+  }
+}
+
+/* Banner */
+.faixa-animacao {
+  padding-top: 56px;
+  /* espaço do menu fixo */
+  background: #212529;
+  /* mesma cor de fundo do GIF */
+}
+
+.faixa-animacao img {
+  display: block;
+  width: 100%;
+  height: clamp(220px, 40vw, 420px);
+  object-fit: cover;
+  /* preenche sem esticar */
+}
+
+
+/* Carrossel estrutura */
+
+.carousel {
+  width: 100%;
+  margin: 0 0 3rem;
+}
+
+.carousel-item {
+  height: 23rem;
+  background: #d0d0d0;
+  /*fundo*/
+}
+
+/* Conteúdo */
+.carousel-item .container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Título */
+.carousel-item h1 {
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Textos */
+.carousel-item p {
+  color: #fff;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+o
+
+/* Botões */
+.carousel-item .btn {
+  font-size: 0.95rem;
+  padding: 0.6rem 1.5rem;
+  background-color: #d45af6;
+  color: #ffffff;
+}
+
+/* Risquinhos */
+.carousel-indicators [data-bs-target] {
+  width: 35px;
+  height: 4px;
+  background-color: #7f07a1;
+  opacity: 0.5;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
+  background-color: #fff;
+}
+
+/* Botão enviar */
+
+.btn-roxo {
+  background: #870d8e;
+  color: white;
+  border: none;
+}
+
+.btn-roxo:hover,
+.btn-roxo:active {
+  background: #d45af6;
+  color: white;
+}
+
+/* Redes sociais hover */
+footer a:hover {
+  color: #d45af6;
+  transition: 0.3s ease;
+}
+
+/* Medida para celular */
+@media (max-width: 576px) {
+  .carousel-item {
+    height: 20rem;
+  }
+
+  .carousel-item h1 {
+    font-size: 1.7rem;
+  }
+
+  .carousel-item p {
+    font-size: 0.95rem;
+  }
+}
